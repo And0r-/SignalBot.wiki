@@ -20,4 +20,15 @@ ausserdem können plugins auch neue triggerpunkte erstellen, die von anderen plu
 zum beispiel kann es ein event plugin geben. Wenn ein event endet führt es alle registrierten funktionen bei diesem trigger aus.
 Ein anderes plugin kann sich dann mit seinen funktionen da einklinken. 
 
+
+multiuser tauglichkeit.
+nachdem der bot in eine gruppe eingeladen ist kann man einmalig mit "/bot admin" zum admin werden.
+Bot admins können dann "/bot config" als pm senden und erhalten einen link auf eine config websiteseite mit token.
+Dort kann er alle instanzen in den verschiedenen messenger sehen und konfigurieren.
+weitere admins in einer instanz hinzufügen
+plugins ein/au schalten pro instanz
+Eine instanz kann mehrere verknüpfte messenger gruppen beinhalten.
+Diese können auch hier verwaltet werden.
+
+
 Bevor ich das aber so ausbaue, will ich aber erst die jetzige version noch ausbauen. Es wird sicher noch einiges geben dass ich erst in diesem Prozess bemerke.
